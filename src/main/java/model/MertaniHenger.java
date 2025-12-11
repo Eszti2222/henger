@@ -3,7 +3,8 @@ package model;
 public class MertaniHenger {
 
     private static int hengerDarab=0;
-    double sugar, magassag;
+    private double sugar;
+    private double magassag;
 
     public MertaniHenger(double sugar, double magassag) {
         this.sugar = sugar;
@@ -23,6 +24,10 @@ public class MertaniHenger {
         return magassag;
     }
 
+    public double terfogat(){
+        return Math.pow(sugar,2)*Math.PI*magassag;
+    }
+
     @Override
     public String toString() {
         return "MertaniHenger{" +
@@ -32,9 +37,5 @@ public class MertaniHenger {
                 '}';
     }
 
-
-public double terfogat(){
- return 0;
-}
 
 }

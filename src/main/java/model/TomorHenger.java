@@ -7,21 +7,24 @@ public class TomorHenger extends MertaniHenger {
         super(sugar, magassag);
         this.fajsuly = fajsuly;
     }
+    public TomorHenger(double sugar, double magassag) {
+        this(sugar, magassag,1);
+    }
 
     public double getFajsuly() {
         return fajsuly;
     }
 
     private double suly(){
-        return 0;
+        return terfogat()*getFajsuly();
     }
 
     @Override
     public String toString() {
         return "TomorHenger{" +
+                ", sugar=" + getSugar() +
+                ", magassag=" + getMagassag() +
                 "fajsuly=" + fajsuly +
-                ", magassag=" + magassag +
-                ", sugar=" + sugar +
                 '}';
     }
 

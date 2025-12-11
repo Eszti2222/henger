@@ -39,9 +39,6 @@ public class Main {
         System.out.println("Hengerek: átlag térfogata: " + atlagTerfogat());
         System.out.println("Csövek súlya: " + csovekSulya());
 
-
-
-
     }
     private List<MertaniHenger>lista(){
         return new ArrayList<>();

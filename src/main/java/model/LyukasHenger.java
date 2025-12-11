@@ -2,19 +2,16 @@ package model;
 
 public class LyukasHenger extends TomorHenger {
 
+    private double vastagsag;
 
-    public LyukasHenger(double sugar, double magassag, double falVast, double fajsuly, double falVast1) {
-        super(sugar, magassag, falVast);
-        this.fajsuly = fajsuly;
-        this.falVast = falVast1;
+    public LyukasHenger(double sugar, double magassag, double fajsuly, double vastagsag) {
+        super(sugar, magassag, fajsuly);
+        this.vastagsag = vastagsag;
     }
 
-    private double fajsuly;
-    private double falVast;
 
-
-    public double getFajsuly() {
-        return fajsuly;
+    public LyukasHenger(double sugar, double magassag, double vastagsag) {
+        this(sugar, magassag, 1, vastagsag);
     }
 
     public double suly(){
@@ -22,8 +19,20 @@ public class LyukasHenger extends TomorHenger {
     }
 
     public double terfogat(){
-        return 0;
+        return Math.PI*Math.pow(vastagsag,2)*getMagassag()-super.terfogat();
     }
 
+    public double getVastagsag() {
+        return vastagsag;
+    }
+
+    @Override
+    public String toString() {
+        return "LyukasHenger{" +
+                ", sugar=" + getSugar() +
+                ", magassag=" + getMagassag() +
+                "vastagsag=" + vastagsag +
+                '}';
+    }
 
 }
