@@ -21,10 +21,18 @@ public class Main {
         for (MertaniHenger henger : hengerek) {
             osszV += henger.terfogat();
         }
-        return osszV / db;
+        //return osszV / db;
+        return osszV / MertaniHenger.getHengerDarab();
     }
-    public double csovekSulya(){
-        return 0;
+    public double csovekSulya() {
+        double osszS = 0;
+        for (MertaniHenger henger : hengerek) {
+            if (henger instanceof LyukasHenger) {
+                osszS += ((LyukasHenger) henger).suly();
+            }
+        }
+        return osszS;
+
     }
     public void run(){
         MertaniHenger mh1 = new MertaniHenger(1,1);
