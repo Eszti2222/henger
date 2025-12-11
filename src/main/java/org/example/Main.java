@@ -16,7 +16,12 @@ public class Main {
     }
 
     public double atlagTerfogat(){
-        return 0;
+        double osszV= 0;
+        int db= MertaniHenger.getHengerDarab();
+        for (MertaniHenger henger : hengerek) {
+            osszV += henger.terfogat();
+        }
+        return osszV / db;
     }
     public double csovekSulya(){
         return 0;
@@ -33,13 +38,16 @@ public class Main {
         System.out.println("V: "+ly.terfogat());
         int db= MertaniHenger.getHengerDarab();
 
-        System.out.printf("Hengerek: %d db: /n", db);
+
+        System.out.printf("A Hengerek: %d db: \n", db);
+
+        //hengerek.for -->tab
         for (MertaniHenger henger:hengerek){
             System.out.println(henger);
         };
-        System.out.println("Hengerek: átlag térfogata: " + atlagTerfogat());
-        System.out.println("Csövek súlya: " + csovekSulya());
-
+        System.out.println("Hengerek átlag térfogata: (%d db): %f\n", db,atlagTerfogat());
+        System.out.println("Csövek súlya: (%d db): %f\n" + csovekSulya());
+        System.out.println("\nössz db: " + db);
     }
     private List<MertaniHenger>lista(){
         return new ArrayList<>();

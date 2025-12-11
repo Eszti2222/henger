@@ -12,6 +12,9 @@ public class MertaniHenger {
         hengerDarab++;
     }
 
+    public static void HengerDarabCsokkent(){
+        MertaniHenger.hengerDarab--;
+    }
     public static int getHengerDarab() {
         return hengerDarab;
     }
