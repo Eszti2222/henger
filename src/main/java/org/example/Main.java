@@ -30,6 +30,7 @@ public class Main {
         hengerek.add(mh2);
         hengerek.add(th);
         hengerek.add(ly);
+        System.out.println("V: "+ly.terfogat());
         int db= MertaniHenger.getHengerDarab();
 
         System.out.printf("Hengerek: %d db: /n", db);

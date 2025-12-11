@@ -17,9 +17,10 @@ public class LyukasHenger extends TomorHenger {
     public double suly(){
      return 0;
     }
-
+@Override
     public double terfogat(){
-        return Math.PI*Math.pow(vastagsag,2)*getMagassag()-super.terfogat();
+        MertaniHenger belso = new MertaniHenger(this.getSugar()-this.vastagsag, this.getMagassag());
+        return super.terfogat()-belso.terfogat();
     }
 
     public double getVastagsag() {
@@ -31,6 +32,7 @@ public class LyukasHenger extends TomorHenger {
         return "LyukasHenger{" +
                 ", sugar=" + getSugar() +
                 ", magassag=" + getMagassag() +
+                ", fajsuly=" + getFajsuly() +
                 "vastagsag=" + vastagsag +
                 '}';
     }
